@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EloiseLaine Events</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Meow+Script&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Column 1: Empty spacer -->
+            <div class="nav-spacer"></div>
+            
+            <!-- Column 2: Logo/Business Name -->
+            <div class="nav-logo">
+                <a href="#home">
+                    <span class="logo-eloise">Eloise</span><span class="logo-laine">Laine</span>
+                </a>
+            </div>
+            
+            <!-- Column 3: Navigation Links -->
+            <div class="nav-links">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-btn" aria-label="Toggle navigation menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+        
+        <!-- Mobile Navigation Menu -->
+        <div class="mobile-nav">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <!-- Column 1: Image -->
+            <div class="hero-image">
+                <img src="pinkflowers.jpg" alt="Beautiful pink flowers arrangement">
+            </div>
+            
+            <!-- Column 2: Text Content -->
+            <div class="hero-content">
+                <h1>Through Her Eyes...</h1>
+                <p>EloiseLaine is here to help you plan your next event. Let us take care of the decorating and design, so you can focus on enjoying your special day. Our team will work with you every step of the way to ensure that your vision becomes a reality.</p>
+                <a href="#packages" class="btn-primary">See our packages</a>
+            </div>
+        </div>
+    </section>
+    
+    <section id="about" class="about">
+        <div class="about-container">
+            <!-- Column 1: Text Content -->
+            <div class="about-content">
+                <h2>Founder and CEO</h2>
+                <p>I'm Michelle Wilson, founder of EloiseLaine, established in 2010. My passion lies in creating unforgettable, meaningful events that reflect each client's unique vision. I love bringing ideas to life—transforming inspiration into beautifully crafted experiences that leave lasting memories. Whether intimate or grand, every event I design is rooted in creativity, intention, and genuine care.</p>
+            </div>
+            
+            <!-- Column 2: Image -->
+            <div class="about-image">
+                <img src="Byrd.jpg" alt="Michelle Wilson, Founder and CEO">
+            </div>
+        </div>
+    </section>
+
+    <!-- Tagline Section -->
+    <section class="tagline">
+        <h1>Unique. Inspired. Visionary.</h1>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="gallery-container">
+            <!-- Weddings -->
+            <div class="gallery-item active" data-category="weddings">
+                <button class="gallery-tab">
+                    <span>Weddings</span>
+                </button>
+                <div class="gallery-panel">
+                    <div class="gallery-grid">
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                    </div>
+                    <button class="gallery-arrow" aria-label="Next images"><span>&#8250;</span></button>
+                </div>
+            </div>
+            
+            <!-- Baby Showers -->
+            <div class="gallery-item" data-category="babyshowers">
+                <button class="gallery-tab">
+                    <span>Baby Showers</span>
+                </button>
+                <div class="gallery-panel">
+                    <div class="gallery-grid">
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                    </div>
+                    <button class="gallery-arrow" aria-label="Next images"><span>&#8250;</span></button>
+                </div>
+            </div>
+            
+            <!-- Birthdays -->
+            <div class="gallery-item" data-category="birthdays">
+                <button class="gallery-tab">
+                    <span>Birthdays</span>
+                </button>
+                <div class="gallery-panel">
+                    <div class="gallery-grid">
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                    </div>
+                    <button class="gallery-arrow" aria-label="Next images"><span>&#8250;</span></button>
+                </div>
+            </div>
+            
+            <!-- Corporate -->
+            <div class="gallery-item" data-category="corporate">
+                <button class="gallery-tab">
+                    <span>Corporate</span>
+                </button>
+                <div class="gallery-panel">
+                    <div class="gallery-grid">
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                        <div class="gallery-placeholder"><span>&#128247;</span></div>
+                    </div>
+                    <button class="gallery-arrow" aria-label="Next images"><span>&#8250;</span></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="packages">
+        <div class="packages-container">
+            <h2 class="packages-title">Our Packages</h2>
+            
+            <!-- Planning Collections (No Catering) -->
+            <div class="packages-group">
+                <h3 class="packages-subtitle">Planning Collections</h3>
+                <div class="packages-grid">
+                    <!-- Package 1: Sacred Vows -->
+                    <div class="package-card">
+                        <h4 class="package-name">The Sacred Vows Experience</h4>
+                        <p class="package-price">Starting at $1,500</p>
+                        <ul class="package-features">
+                            <li>Two private planning consultations</li>
+                            <li>Custom ceremony timeline design</li>
+                            <li>Rehearsal direction and coordination</li>
+                            <li>Sound system coordination</li>
+                            <li>Professional vendor liaison management</li>
+                            <li>Four hours of wedding-day oversight</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Package 2: Elegant Union -->
+                    <div class="package-card">
+                        <h4 class="package-name">The Elegant Union Collection</h4>
+                        <p class="package-price">Starting at $2,000</p>
+                        <ul class="package-features">
+                            <li>Comprehensive ceremony and reception planning</li>
+                            <li>Sanctuary ceremony coordination</li>
+                            <li>Reception space transformation and banquet setup</li>
+                            <li>Tables, chairs, and premium standard linens</li>
+                            <li>Custom event timeline and detailed floor plan</li>
+                            <li>Decor placement and styling coordination</li>
+                            <li>Eight hours of wedding-day management</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Package 3: Timeless Love -->
+                    <div class="package-card">
+                        <h4 class="package-name">The Timeless Love Signature Collection</h4>
+                        <p class="package-price">Starting at $2,800</p>
+                        <ul class="package-features">
+                            <li>Complete wedding planning from booking to farewell</li>
+                            <li>Unlimited private consultations</li>
+                            <li>Vendor sourcing, negotiation, and coordination</li>
+                            <li>Ceremony and reception production oversight</li>
+                            <li>Rehearsal management and full wedding-day direction</li>
+                            <li>Guest flow design, layout planning, and timeline creation</li>
+                            <li>Eight hours of executive event oversight</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Planning + Catering Collections -->
+            <div class="packages-group">
+                <h3 class="packages-subtitle">Planning + Catering Collections</h3>
+                <div class="packages-grid">
+                    <!-- Package 4: Covenant Celebration -->
+                    <div class="package-card">
+                        <h4 class="package-name">The Covenant Celebration</h4>
+                        <p class="package-price">Starting at $3,500</p>
+                        <ul class="package-features">
+                            <li>Everything in The Elegant Union Collection, plus:</li>
+                            <li>Chef-curated buffet (two entrees and two sides)</li>
+                            <li>Refined non-alcoholic beverage service</li>
+                            <li>Cake presentation table styling</li>
+                            <li>Professional serving staff</li>
+                            <li>Culinary team coordination and kitchen management</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Package 5: Forever Promise -->
+                    <div class="package-card">
+                        <h4 class="package-name">The Forever Promise Collection</h4>
+                        <p class="package-price">Starting at $4,400</p>
+                        <ul class="package-features">
+                            <li>Full-service wedding planning</li>
+                            <li>Ceremony and reception coordination</li>
+                            <li>Elegant buffet meal service</li>
+                            <li>Fine tableware (plates, utensils, napkins)</li>
+                            <li>Curated beverage station (tea, lemonade, infused water)</li>
+                            <li>Cleanup and breakdown management</li>
+                            <li>Eight hours of event oversight</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Package 6: Royal Covenant -->
+                    <div class="package-card">
+                        <h4 class="package-name">The Royal Covenant Experience</h4>
+                        <p class="package-price">Starting at $6,000</p>
+                        <ul class="package-features">
+                            <li>Luxury full-service planning and design</li>
+                            <li>Ceremony and reception orchestration</li>
+                            <li>Premium buffet or plated dining experience</li>
+                            <li>Private custom menu consultation</li>
+                            <li>Dedicated culinary and service team</li>
+                            <li>Upgraded linens and design consultation</li>
+                            <li>Head table styling</li>
+                            <li>Ten hours of executive-level event oversight</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="contact" class="section">
+        <h2>Contact</h2>
+    </section>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
+
+
